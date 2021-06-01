@@ -2,9 +2,11 @@ These steps are very general, you do not actual need any code to setup a github 
 
 1. First step, click on your profile, and choose settings, then click Developer Settings.
 
-<img align="center" height="500" alt="image1" src="./ScreenShot2021-05-28at9.32.17PM.png">
-<img align="center" height="500" alt="image3" src="./ScreenShot2021-05-28at9.32.56PM.png">
-  
+<p align="center">
+<img height="500" alt="image1" src="./ScreenShot2021-05-28at9.32.17PM.png">
+<img height="500" alt="image3" src="./ScreenShot2021-05-28at9.32.56PM.png">
+</p>
+
 2. Three different options should then be available to you, you want to be sure the GitHub Application option is selected. Go ahead and select the create New GitHub App button at the top right side of the screen.
 
 <img align="center" height="500" alt="image5" src="./ScreenShot2021-05-28at9.33.20PM.png">

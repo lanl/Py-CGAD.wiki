@@ -54,12 +54,11 @@ Click Start a New Channel button.
 8. There are a few more options, but that covers the essentials. On the bottom of the **Application Settings Page** you can click the Create App button.
 
 <p align="center">  
-<img width="300" alt="image11" src="./ScreenShot2021-05-28at9.38.58PM.png">
+<img width="400" alt="image12" src="./ScreenShot2021-05-28at9.40.02PM.png">
 </p>
 
 9. 
 
-   ![image12](./ScreenShot2021-05-28at9.40.02PM.png)
    ![image13](./ScreenShot2021-05-28at9.40.29PM.png)
    ![image14](./ScreenShot2021-05-28at9.41.15PM.png)
    ![image15](./ScreenShot2021-05-28at9.41.26PM.png)

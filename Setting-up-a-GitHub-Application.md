@@ -13,8 +13,22 @@ These steps are very general, you do not actual need any code to setup a github 
 
 <img height="400" alt="image6" src="./ScreenShot2021-05-28at9.33.36PM.png">
 
-   ![image7](./ScreenShot2021-05-28at9.36.30PM.png)
-   ![image8](./ScreenShot2021-05-28at9.36.51PM.png)
+4. At this point you will be provided with a form, there are a few items that are required in order to register the application.
+
+<img height="500" alt="image7" src="./ScreenShot2021-05-28at9.36.30PM.png">
+
+The required items are:
+
+* GitHub App name - it is what it says the name you want to call your application
+* Homepage URL - a link to the GitHub repository or the homepage of the application
+* Webhook URL - a way to communicate between GitHub and a server you are hosting
+
+In this demonstration I will not show you how to setup a webhook url because I have not yet created an application that needs it.
+
+5. As mentioned earlier however, a webhook url is required even if I don't care to utilize it. So we will use https://smee.io/ to generate an appropriate url. If you ever wanted to add a server that has extra functionality it is still a possibility.
+  
+<img height="500" alt="image8" src="./ScreenShot2021-05-28at9.36.51PM.png">
+
    ![image9](./ScreenShot2021-05-28at9.37.01PM.png)
    ![image10](./ScreenShot2021-05-28at9.38.50PM.png)
    ![image11](./ScreenShot2021-05-28at9.38.58PM.png)

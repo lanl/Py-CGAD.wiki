@@ -66,10 +66,11 @@ Click Start a New Channel button.
 10. Nearer the bottom of the **Application Settings Page** there is an option to create a private key. 
 
 <p align="center">  
-<img width="400" alt="image12" src="./ScreenShot2021-05-28at9.41.15PM.png">
+<img width="400" alt="image14" src="./ScreenShot2021-05-28at9.41.15PM.png">
 </p>
 
-   ![image14](./ScreenShot2021-05-28at9.41.15PM.png)
+Click the Generate Private Key and save the pem file downloaded by your browser. The pem file is essential for authenticating with GitHub through RESTful API calls. 
+
    ![image15](./ScreenShot2021-05-28at9.41.26PM.png)
    ![image16](./ScreenShot2021-05-29at10.23.51AM.png)
    ![image17](./ScreenShot2021-05-29at10.24.29AM.png)

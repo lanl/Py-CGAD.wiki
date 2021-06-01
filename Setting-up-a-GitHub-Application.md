@@ -11,7 +11,7 @@ These steps are very general, you do not actual need any code to setup a github 
 
 3. You will need to provide your password at this point.
 
-<img height="300" alt="image6" src="./ScreenShot2021-05-28at9.33.36PM.png">
+<img height="400" alt="image6" src="./ScreenShot2021-05-28at9.33.36PM.png">
 
    ![image7](./ScreenShot2021-05-28at9.36.30PM.png)
    ![image8](./ScreenShot2021-05-28at9.36.51PM.png)

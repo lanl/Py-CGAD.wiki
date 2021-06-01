@@ -54,7 +54,7 @@ Click Start a New Channel button.
 8. There are a few more options, but that covers the essentials. On the bottom of the **Application Settings Page** you can click the Create App button.
 
 <p align="center">  
-<img width="400" alt="image12" src="./ScreenShot2021-05-28at9.40.02PM.png">
+<img width="500" alt="image12" src="./ScreenShot2021-05-28at9.40.02PM.png">
 </p>
 
 9. 

@@ -9,9 +9,10 @@ These steps are very general, you do not actual need any code to setup a github 
 
 <img height="500" alt="image5" src="./ScreenShot2021-05-28at9.33.20PM.png">
 
-3. 
+3. You will need to provide your password at this point.
 
-   ![image6](./ScreenShot2021-05-28at9.33.36PM.png)
+<img height="300" alt="image6" src="./ScreenShot2021-05-28at9.33.36PM.png">
+
    ![image7](./ScreenShot2021-05-28at9.36.30PM.png)
    ![image8](./ScreenShot2021-05-28at9.36.51PM.png)
    ![image9](./ScreenShot2021-05-28at9.37.01PM.png)

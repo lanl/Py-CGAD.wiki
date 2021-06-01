@@ -1,8 +1,8 @@
 These steps are very general, you do not actual need any code to setup a github application. What is needed is the url's where the application will be hosted.
 
-<img height="400" alt="image1" src="./ScreenShot2021-05-28at9.32.17PM.png">
+<img height="500" alt="image1" src="./ScreenShot2021-05-28at9.32.17PM.png">
+<img height="500" alt="image3" src="./ScreenShot2021-05-28at9.32.56PM.png">
   
-   ![image3](./ScreenShot2021-05-28at9.32.56PM.png)
    ![image4](./ScreenShot2021-05-28at9.33.12PM.png)
    ![image5](./ScreenShot2021-05-28at9.33.20PM.png)
    ![image6](./ScreenShot2021-05-28at9.33.36PM.png)

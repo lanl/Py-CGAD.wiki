@@ -31,9 +31,7 @@ The required items are:
 * Homepage URL - a link to the GitHub repository or the homepage of the application
 * Webhook URL - a way to communicate between GitHub and a server you are hosting
 
-In this demonstration I will not show you how to setup a webhook url because I have not yet created an application that needs it.
-
-5. As mentioned earlier however, a webhook url is required even if I don't care to utilize it. So we will use https://smee.io/ to generate an appropriate url. If you ever wanted to add a server that has extra functionality it is still a possibility.
+5. We can get an appropriate webhook url fromm [smee.io](https://smee.io/). I won't get into the details on how to receive payloads from GitHub using a server it is enough to simply have the url. 
 
 <p align="center">  
 <img height="500" alt="image8" src="./ScreenShot2021-05-28at9.36.51PM.png">

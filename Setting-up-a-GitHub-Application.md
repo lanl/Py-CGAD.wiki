@@ -45,9 +45,14 @@ Click Start a New Channel button.
 <img width="300" alt="image9" src="./ScreenShot2021-05-28at9.37.01PM.png">
 </p>
 
+7. The next step on the **Application Settings Page** is to define the permission that your app needs in order to execute. For instance, if my app only interacts with the settings I may only need to ensure the application has permission to make changes there. 
 
-   ![image10](./ScreenShot2021-05-28at9.38.50PM.png)
-   ![image11](./ScreenShot2021-05-28at9.38.58PM.png)
+<p align="center">  
+<img width="500" alt="image10" src="./ScreenShot2021-05-28at9.38.50PM.png">
+</p>
+
+
+![image11](./ScreenShot2021-05-28at9.38.58PM.png)
    ![image12](./ScreenShot2021-05-28at9.40.02PM.png)
    ![image13](./ScreenShot2021-05-28at9.40.29PM.png)
    ![image14](./ScreenShot2021-05-28at9.41.15PM.png)

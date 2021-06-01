@@ -5,11 +5,10 @@ These steps are very general, you do not actual need any code to setup a github 
 <img height="500" alt="image1" src="./ScreenShot2021-05-28at9.32.17PM.png">
 <img height="500" alt="image3" src="./ScreenShot2021-05-28at9.32.56PM.png">
   
-2. Three different options should then be available to you, you want to be sure the GitHub Application option is selected.
+2. Three different options should then be available to you, you want to be sure the GitHub Application option is selected. Go ahead and select the create new.
 
-<img width="200" alt="image4" src="./ScreenShot2021-05-28at9.33.12PM.png">
+<img width="200" alt="image5" src="./ScreenShot2021-05-28at9.33.20PM.png">
 
-   ![image5](./ScreenShot2021-05-28at9.33.20PM.png)
    ![image6](./ScreenShot2021-05-28at9.33.36PM.png)
    ![image7](./ScreenShot2021-05-28at9.36.30PM.png)
    ![image8](./ScreenShot2021-05-28at9.36.51PM.png)

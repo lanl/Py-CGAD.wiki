@@ -71,6 +71,11 @@ Click Start a New Channel button.
 
 Click the Generate Private Key and save the pem file downloaded by your browser. The pem file is essential for authenticating with GitHub through RESTful API calls. 
 
-   ![image15](./ScreenShot2021-05-28at9.41.26PM.png)
+<p align="center">  
+<img width="600" alt="image14" src="./ScreenShot2021-05-28at9.41.26PM.png">
+</p>
+
+11. All that remains is to install the application on the repositories that you want to use it with. 
+
    ![image16](./ScreenShot2021-05-29at10.23.51AM.png)
    ![image17](./ScreenShot2021-05-29at10.24.29AM.png)

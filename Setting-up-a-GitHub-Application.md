@@ -7,7 +7,7 @@ These steps are very general, you do not actual need any code to setup a github 
   
 2. Three different options should then be available to you, you want to be sure the GitHub Application option is selected. Go ahead and select the create new.
 
-<img width="200" alt="image5" src="./ScreenShot2021-05-28at9.33.20PM.png">
+<img height="500" alt="image5" src="./ScreenShot2021-05-28at9.33.20PM.png">
 
    ![image6](./ScreenShot2021-05-28at9.33.36PM.png)
    ![image7](./ScreenShot2021-05-28at9.36.30PM.png)

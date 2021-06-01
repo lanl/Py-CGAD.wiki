@@ -2,20 +2,20 @@ These steps are very general, you do not actual need any code to setup a github 
 
 1. First step, click on your profile, and choose settings, then click Developer Settings.
 
-<img height="500" alt="image1" src="./ScreenShot2021-05-28at9.32.17PM.png">
-<img height="500" alt="image3" src="./ScreenShot2021-05-28at9.32.56PM.png">
+<img align="center" height="500" alt="image1" src="./ScreenShot2021-05-28at9.32.17PM.png">
+<img align="center" height="500" alt="image3" src="./ScreenShot2021-05-28at9.32.56PM.png">
   
 2. Three different options should then be available to you, you want to be sure the GitHub Application option is selected. Go ahead and select the create New GitHub App button at the top right side of the screen.
 
-<img height="500" alt="image5" src="./ScreenShot2021-05-28at9.33.20PM.png">
+<img align="center" height="500" alt="image5" src="./ScreenShot2021-05-28at9.33.20PM.png">
 
 3. You will need to provide your password at this point.
 
-<img height="400" alt="image6" src="./ScreenShot2021-05-28at9.33.36PM.png">
+<img align="center" height="400" alt="image6" src="./ScreenShot2021-05-28at9.33.36PM.png">
 
 4. At this point you will be provided with a form, there are a few items that are required in order to register the application.
 
-<img height="500" alt="image7" src="./ScreenShot2021-05-28at9.36.30PM.png">
+<img align="center" height="500" alt="image7" src="./ScreenShot2021-05-28at9.36.30PM.png">
 
 The required items are:
 
@@ -27,7 +27,7 @@ In this demonstration I will not show you how to setup a webhook url because I h
 
 5. As mentioned earlier however, a webhook url is required even if I don't care to utilize it. So we will use https://smee.io/ to generate an appropriate url. If you ever wanted to add a server that has extra functionality it is still a possibility.
   
-<img height="500" alt="image8" src="./ScreenShot2021-05-28at9.36.51PM.png">
+<img align="center" height="500" alt="image8" src="./ScreenShot2021-05-28at9.36.51PM.png">
 
    ![image9](./ScreenShot2021-05-28at9.37.01PM.png)
    ![image10](./ScreenShot2021-05-28at9.38.50PM.png)

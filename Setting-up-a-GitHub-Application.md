@@ -37,7 +37,15 @@ The required items are:
 <img height="500" alt="image8" src="./ScreenShot2021-05-28at9.36.51PM.png">
 </p>
 
-   ![image9](./ScreenShot2021-05-28at9.37.01PM.png)
+Click Start a New Channel button.
+
+6. A screen will appear giving you some advice on how to get a server running, but all you need is the url.
+
+<p align="center">  
+<img width="300" alt="image9" src="./ScreenShot2021-05-28at9.37.01PM.png">
+</p>
+
+
    ![image10](./ScreenShot2021-05-28at9.38.50PM.png)
    ![image11](./ScreenShot2021-05-28at9.38.58PM.png)
    ![image12](./ScreenShot2021-05-28at9.40.02PM.png)

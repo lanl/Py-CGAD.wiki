@@ -1,4 +1,4 @@
-These steps are very general, you do not actual need any code to setup a github application. What is needed is the url's where the application will be hosted.
+These steps are very general, you do not actually need any code to setup a GitHub application. What is needed is the URL's where the application will be hosted.
 
 1. First step, click on your profile, and choose settings, then click Developer Settings.
 
@@ -31,7 +31,7 @@ The required items are:
 * Homepage URL - a link to the GitHub repository or the homepage of the application
 * Webhook URL - a way to communicate between GitHub and a server you are hosting
 
-5. We can get an appropriate webhook url fromm [smee.io](https://smee.io/). I won't get into the details on how to receive payloads from GitHub using a server it is enough to simply have the url and copy it into the Webhook URL field on the **Applications Settings Page**. 
+5. We can get an appropriate webhook URL from [smee.io](https://smee.io/). I won't get into the details on how to receive payloads from GitHub using a server it is enough to have the URL and copy it into the Webhook URL field on the **Applications Settings Page**. 
 
 <p align="center">  
 <img height="500" alt="image8" src="./ScreenShot2021-05-28at9.36.51PM.png">
@@ -39,7 +39,7 @@ The required items are:
 
 Click Start a New Channel button.
 
-6. A screen will appear giving you some advice on how to get a server running, but all you need is the url.
+6. A screen will appear giving you some advice on how to get a server running, but all you need is the URL.
 
 <p align="center">  
 <img width="300" alt="image9" src="./ScreenShot2021-05-28at9.37.01PM.png">
@@ -51,19 +51,19 @@ Click Start a New Channel button.
 <img width="500" alt="image10" src="./ScreenShot2021-05-28at9.38.50PM.png">
 </p>
 
-8. There are a few more options, but that covers the essentials. On the bottom of the **Application Creation Page** you can click the Create App button.
+8. There are a few more options, but that covers the essentials. At the bottom of the **Application Creation Page** you can click the Create App button.
 
 <p align="center">  
 <img width="600" alt="image12" src="./ScreenShot2021-05-28at9.40.02PM.png">
 </p>
 
-9. A new page will appear the **Application Settings Page**. At this point your app has been registered with GitHub and it will be assigned a unique id the **App Id** which will show up near the top of the **Application Settings Page**. This number is needed by Py-CGAD when actually building a python app so you should take note of it. Probably the best thing about GitHub applications is their secure authentication. At this point your app has no way of authenticating itself. You will notice in the image below immediately after creating the app there will be a banner at the top of the page indicating that there are no secret keys associated with your app. 
+9. A new page will appear the **Application Settings Page**. At this point your app has been registered with GitHub and it will be assigned a unique id the **App Id** which will show up near the top of the **Application Settings Page**. This number is needed by Py-CGAD when actually building a python app so you should take note of it. Probably the best thing about GitHub applications is their secure authentication. At this point, your app has no way of authenticating itself. You will notice in the image below immediately after creating the app there will be a banner at the top of the page indicating that there are no secret keys associated with your app. 
 
 <p align="center">  
 <img alt="image13" src="./ScreenShot2021-05-28at9.40.29PM.png">
 </p>
 
-10. Nearer the bottom of the **Application Settings Page** there is an option to create a private key. 
+10. At the bottom of the **Application Settings Page** there is an option to create a private key. 
 
 <p align="center">  
 <img width="400" alt="image14" src="./ScreenShot2021-05-28at9.41.15PM.png">

@@ -19,7 +19,7 @@ These steps are very general, you do not actually need any code to setup a GitHu
 <img height="400" alt="image6" src="./ScreenShot2021-05-28at9.33.36PM.png">
 </p>
 
-4. At this point you will be provided with a form. I will call this the **Application Creation Page**, there are a few items that are required in order to register the application with GitHub.
+4. Next, you will be provided with a form. I will call this the **Application Creation Page**, there are a few items that are required in order to register the application with GitHub.
 
 <p align="center">
 <img height="500" alt="image7" src="./ScreenShot2021-05-28at9.36.30PM.png">
@@ -57,7 +57,7 @@ Click Start a New Channel button.
 <img width="600" alt="image12" src="./ScreenShot2021-05-28at9.40.02PM.png">
 </p>
 
-9. A new page will appear the **Application Settings Page**. At this point your app has been registered with GitHub and it will be assigned a unique id the **App Id** which will show up near the top of the **Application Settings Page**. This number is needed by Py-CGAD when actually building a python app so you should take note of it. Probably the best thing about GitHub applications is their secure authentication. At this point, your app has no way of authenticating itself. You will notice in the image below immediately after creating the app there will be a banner at the top of the page indicating that there are no secret keys associated with your app. 
+9. A new page will appear the **Application Settings Page**. At this point, your app has been registered with GitHub and it will be assigned a unique id the **App Id** which will show up near the top of the **Application Settings Page**. This number is needed by Py-CGAD when actually building a python app so you should take note of it. Probably the best thing about GitHub applications is their secure authentication. At this point, your app has no way of authenticating itself. You will notice in the image below immediately after creating the app there will be a banner at the top of the page indicating that there are no secret keys associated with your app. 
 
 <p align="center">  
 <img alt="image13" src="./ScreenShot2021-05-28at9.40.29PM.png">
